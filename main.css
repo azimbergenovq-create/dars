@@ -1,0 +1,66 @@
+body{
+    background: rgba(42, 93, 90, 1);
+}
+h1{
+    text-align: center;
+}
+
+.one{
+        margin-left: 381px; margin-top: 22px;
+width: 636px;
+height: 116px;
+background: rgba(49, 19, 19, 1);
+    color: white;
+margin: 200px auto
+font-size: 300pxpx;
+font-weight: 600;
+
+text-align: justify;
+
+}
+.three{
+    width: 1000px;
+height: 638px;
+box-sizing: border-box;
+border: 10px solid rgba(255, 6, 6, 1);
+background: rgba(0, 0, 0, 1);
+margin: 200px;
+margin-top: 50px;
+}
+.four{
+    width: 896px;
+height: 259px;
+background: rgba(31, 232, 183, 1);
+margin: 52px 45px;
+
+
+}
+.five{
+    width: 896px;
+height: 259px;
+background: rgba(31, 232, 183, 1);
+margin: 52px 45px;
+}
+.nice{
+color: rgba(0, 0, 0, 1);
+
+
+font-size: 24px;
+font-weight: 600;
+
+text-align: justify;
+margin: 40px 54px;
+margin-top: 54px;
+}
+.ten{
+color: rgba(0, 0, 0, 1);
+
+
+font-size: 24px;
+font-weight: 600;
+
+text-align: justify;
+margin: 40px 54px;
+}
+
+
